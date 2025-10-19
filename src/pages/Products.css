@@ -1,0 +1,152 @@
+/* Products.css */
+
+/* .products-section {
+  padding: 2rem;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+.products-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+
+
+
+.products-page {
+  padding: 2rem;
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.filters select {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+} */
+
+/* src/pages/Products.css */
+
+.products-section {
+  padding: 2rem;
+}
+
+.products-title {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.products-container {
+  display: flex;
+  gap: 2rem;
+}
+
+.sidebar {
+  width: 250px;
+  border-right: 1px solid #ccc;
+  padding-right: 1rem;
+}
+
+.filters label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 14px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  flex: 1;
+}
+.clear-button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.clear-button:hover {
+  background-color: #d9363e;
+}
+
+
+/* Products.css */
+.products-section {
+  padding: 2rem;
+}
+.products-title {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.products-container {
+  display: flex;
+  gap: 2rem;
+}
+.sidebar {
+  width: 250px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  flex: 1;
+}
+
+/* SearchBar.css */
+.search-bar {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.search-bar input {
+  width: 80%;
+  max-width: 500px;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Filters.css */
+.filters {
+  border-right: 1px solid #ddd;
+  padding-right: 1rem;
+}
+.filters h3 {
+  margin-top: 1rem;
+}
+.filters label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 14px;
+}
+.filters select {
+  width: 100%;
+  padding: 0.4rem;
+}

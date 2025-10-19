@@ -1,0 +1,101 @@
+.bill-card {
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  max-width: 340px;
+  width: 100%;
+  margin-top: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  transition: all 0.3s ease-in-out;
+}
+
+.bill-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.bill-line {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.bill-line.total {
+  font-weight: 700;
+  font-size: 1.25rem;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+  margin-top: 20px;
+}
+
+.discount {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.checkout-btn {
+  background: #0077ff;
+  color: #fff;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 10px;
+  width: 100%;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background: #005dd1;
+}
+
+.checkout-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.cart-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+/* Cart items (left section) */
+.cart-items {
+  flex: 2;
+  min-width: 300px;
+}
+
+/* Bill section (right section) */
+.bill-section {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Responsive layout for tablets and phones */
+@media (max-width: 768px) {
+  .cart-container {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .cart-items, .bill-section {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .bill-card {
+    max-width: 100%;
+    width: 100%;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  }
+}
